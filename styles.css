@@ -14,6 +14,7 @@ body{
     background-position: center center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    overflow: hidden;
 }
 
 .container{
@@ -54,6 +55,7 @@ h1{
         background-image: url(foto-vertical.jpeg);
         background-position: center top;
         box-sizing: border-box;
+        height: 100dvh;
     }
     
     h1{
